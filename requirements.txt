@@ -1,0 +1,2 @@
+bambulabs-api>=2.6.6
+schedule>=1.2.0
